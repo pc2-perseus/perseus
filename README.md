@@ -32,29 +32,18 @@ Here’s a first look at the software:
 ## What's new?
 
 <!-- CHANGELOG START -->
-Version **27.1.0** includes the following updates:
+Version **27.3.1** includes the following updates:
 
 
 ### PERSEUS
 
-- _Added_
-  - Bulk operations for the `DatabaseManager`
-  - Users with the OWNER role can now unassign any task, not only tasks assigned to themselves
-  - State machine support for the Project Create service
-  - New "Assigned tasks" dashboard widget showing the current user's open tasks
-  - New API endpoint to fetch all assigned tasks for the current user
-  - Search presets in Project Search
-  - Parent/children resource hierarchy in the Project Details view
-  - Configurable display fields for project search results
 - _Fixed_
-  - `PushState.get_tasks()` no longer raises a `TypeError` when called with the `include_form` keyword argument
-  - The login page is now displayed correctly after a session becomes invalid, instead of leaving the re-login modal on screen
-  - An error message is now shown when attempting to assign a task that has already been assigned, and the task list refreshes to reflect the current assignment
+  - The Andromeda endpoint for the responsible users of a project (`responsible-users/{project_oid}`) now includes the `username` of the principal investigator and the person of contact again; it was missing since the responses were restricted in 27.3.0
 
 ### Andromeda
 
-- _Added_
-  - A user-facing message is now displayed when the server returns a 429 (too many requests) error, prompting the user to retry after a short wait
+- _Fixed_
+  - The "My projects" page no longer links to the proposal form for users without projects when the `compute-proposal` module is disabled
 <!-- CHANGELOG END -->
 
 <a href="https://perseus-project.pc2.uni-paderborn.de/changelog/">Click here to view the complete changelog</a>.
